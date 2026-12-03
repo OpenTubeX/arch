@@ -157,13 +157,6 @@ if [[ -n "$nightly_directory" && -d "$nightly_directory" ]]; then
 fi
 
 gpg --batch --armor --export "$ARCH_GPG_KEY_ID" > "$repository_directory/opentubex.asc"
-cp \
-  "$project_directory/static/CNAME" \
-  "$project_directory/static/code-blocks.js" \
-  "$project_directory/static/favicon.ico" \
-  "$project_directory/static/favicon.svg" \
-  "$project_directory/static/index.html" \
-  "$project_directory/static/og.png" \
-  "$project_directory/static/style.css" \
-  "$repository_directory/"
+# The landing page and its assets.
+cp -R "$project_directory/static/." "$repository_directory/"
 touch "$repository_directory/.nojekyll"

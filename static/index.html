@@ -3,105 +3,219 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenTubeX Arch repository</title>
   <meta name="description" content="Install OpenTubeX on Arch Linux and Arch Linux ARM from its official pacman repository.">
+  <link rel="canonical" href="https://arch.opentubex.org/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f5f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OpenTubeX">
+  <meta property="og:url" content="https://arch.opentubex.org/">
   <meta property="og:title" content="OpenTubeX Arch repository">
-  <meta property="og:description" content="Arch Linux and Arch Linux ARM packages">
+  <meta property="og:description" content="Signed Arch Linux packages and nightly builds">
   <meta property="og:image" content="https://arch.opentubex.org/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="OpenTubeX Arch repository">
-  <meta name="twitter:description" content="Arch Linux and Arch Linux ARM packages">
+  <meta name="twitter:description" content="Signed Arch Linux packages and nightly builds">
   <meta name="twitter:image" content="https://arch.opentubex.org/og.png">
-  <title>OpenTubeX Arch Repository</title>
-  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/style.css">
-  <script src="/code-blocks.js" defer></script>
+  <script src="/site.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1 id="opentubex-arch-repository">OpenTubeX Arch repository</h1>
-    <p>
-      Arch Linux and Arch Linux ARM packages for
-      <a href="https://opentubex.org/">OpenTubeX</a>, built for
-      <code>x86_64</code> and <code>aarch64</code>.
-    </p>
+  <div class="page-bg" aria-hidden="true"></div>
 
-    <h2 id="install">Install</h2>
-    <p>Download the signing key and check its fingerprint:</p>
-    <div class="card">
-      <pre><code class="language-shell">curl -fsSL -o opentubex.asc https://arch.opentubex.org/opentubex.asc
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="https://opentubex.org/">
+        <img src="/mark.svg" alt="" width="30" height="30">
+        <span>OpenTubeX</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="https://opentubex.org/downloads/"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10l5 5l5-5"/></g></svg><span class="nav__label">Downloads</span></a>
+        <a href="https://opentubex.org/docs/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v16m8.001-2A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2a5 5 0 0 1 4-2z"/></svg><span class="nav__label">Docs</span></a>
+        <a href="https://opentubex.org/changelog/"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9a9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5m4-1v5l4 2"/></g></svg><span class="nav__label">Changelog</span></a>
+        <a class="nav__icon-link" href="https://github.com/OpenTubeX/arch" aria-label="Source on GitHub" title="Source on GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="page-hero__signal" aria-hidden="true">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMid slice">
+        <g transform="translate(980 160)">
+          <path class="wave wave--b" d="M-460 20 Q-300 -50 -140 20 T180 20 T460 20"/>
+          <path class="wave wave--a" d="M-500 50 Q-320 -20 -140 50 T220 50 T500 50"/>
+          <path class="wave wave--b" d="M-380 -30 Q-250 -90 -120 -30 T140 -30 T380 -30"/>
+          <path class="wave wave--a" d="M-300 -70 Q-190 -120 -80 -70 T140 -70 T300 -70"/>
+          <g fill="#f34132">
+            <circle cx="-140" cy="20" r="3" opacity="0.65"/>
+            <circle cx="0" cy="-30" r="2.5" opacity="0.45"/>
+            <circle cx="140" cy="20" r="3" opacity="0.65"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <div class="page-hero__mesh" aria-hidden="true"></div>
+    <div class="page-hero__content">
+      <p class="eyebrow">Arch Linux</p>
+      <h1><span class="page-hero__icon" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M11.39.605C10.376 3.092 9.764 4.72 8.635 7.132c.693.734 1.543 1.589 2.923 2.554c-1.484-.61-2.496-1.224-3.252-1.86C6.86 10.842 4.596 15.138 0 23.395c3.612-2.085 6.412-3.37 9.021-3.862a6.6 6.6 0 0 1-.171-1.547l.003-.115c.058-2.315 1.261-4.095 2.687-3.973c1.426.12 2.534 2.096 2.478 4.409a6.5 6.5 0 0 1-.146 1.243c2.58.505 5.352 1.787 8.914 3.844c-.702-1.293-1.33-2.459-1.929-3.57c-.943-.73-1.926-1.682-3.933-2.713c1.38.359 2.367.772 3.137 1.234c-6.09-11.334-6.582-12.84-8.67-17.74zM22.898 21.36v-.623h-.234v-.084h.562v.084h-.234v.623h.331v-.707h.142l.167.5l.034.107l.038-.114l.17-.493H24v.707h-.091v-.593l-.206.593h-.084l-.205-.602v.602h-.091"/></svg></span>OpenTubeX Arch repository</h1>
+      <p class="page-hero__lede">Signed Arch Linux and Arch Linux ARM packages for OpenTubeX. Add the repository once, and pacman updates OpenTubeX with the rest of your system.</p>
+      <ul class="facts">
+          <li><span>x86_64 and aarch64</span></li>
+          <li><span>Stable and nightly repositories</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="layout">
+    <main class="content">
+      <section aria-labelledby="install">
+        <h2 id="install">Install</h2>
+        <ol class="steps">
+          <li>
+            <p>Download the signing key and check its fingerprint:</p>
+            <div class="card">
+              <pre><code class="language-shell">curl -fsSL -o opentubex.asc https://arch.opentubex.org/opentubex.asc
 gpg --show-keys --fingerprint opentubex.asc</code></pre>
-    </div>
-    <p>It must match:</p>
-    <div class="card">
-      <pre><code>4A60 0616 2524 0FB5 6569  221B 4672 DA44 5C55 F193</code></pre>
-    </div>
-
-    <p>Import and trust the key:</p>
-    <div class="card">
-      <pre><code class="language-shell">sudo pacman-key --add opentubex.asc
+            </div>
+            <p>It must match:</p>
+            <div class="card">
+              <pre><code>4A60 0616 2524 0FB5 6569  221B 4672 DA44 5C55 F193</code></pre>
+            </div>
+          </li>
+          <li>
+            <p>Import and trust the key:</p>
+            <div class="card">
+              <pre><code class="language-shell">sudo pacman-key --add opentubex.asc
 sudo pacman-key --lsign-key 4A60061625240FB56569221B4672DA445C55F193</code></pre>
-    </div>
-
-    <p>
-      Add the repository. If <code>/etc/pacman.conf</code> already has an
-      <code>[opentubex-nightly]</code> section, remove it first, or pacman keeps
-      installing nightly builds.
-    </p>
-    <div class="card">
-      <pre><code class="language-shell">sudo pacman-conf --repo-list | grep -qxF 'opentubex' ||
+            </div>
+          </li>
+          <li>
+            <p>
+              Add the repository. If <code>/etc/pacman.conf</code> already has an
+              <code>[opentubex-nightly]</code> section, remove it first, or pacman keeps
+              installing nightly builds.
+            </p>
+            <div class="card">
+              <pre><code class="language-shell">sudo pacman-conf --repo-list | grep -qxF 'opentubex' ||
   printf '%s\n' '' '[opentubex]' 'SigLevel = Required DatabaseRequired' \
     'Server = https://arch.opentubex.org/$repo/$arch' |
   sudo tee -a /etc/pacman.conf &gt;/dev/null</code></pre>
-    </div>
+            </div>
+          </li>
+          <li>
+            <p>Install OpenTubeX, or update it with the rest of your system:</p>
+            <div class="card">
+              <pre><code class="language-shell">sudo pacman -Syu opentubex</code></pre>
+            </div>
+          </li>
+        </ol>
+      </section>
 
-    <p>Install OpenTubeX, or update it with the rest of your system:</p>
-    <div class="card">
-      <pre><code class="language-shell">sudo pacman -Syu opentubex</code></pre>
-    </div>
-
-    <h2 id="nightly-builds">Nightly builds</h2>
-    <p>
-      To follow development snapshots, trust the same signing key and add the
-      nightly repository instead. It also receives stable releases. If
-      <code>/etc/pacman.conf</code> already has an <code>[opentubex]</code>
-      section, remove it first, or pacman keeps installing the stable package.
-    </p>
-    <div class="card">
-      <pre><code class="language-shell">sudo pacman-conf --repo-list | grep -qxF 'opentubex-nightly' ||
+      <section aria-labelledby="nightly-builds">
+        <h2 id="nightly-builds">Nightly builds</h2>
+        <p>
+          To follow development snapshots, trust the same signing key and add the
+          nightly repository instead. It also receives stable releases.
+        </p>
+        <div class="note">
+          <p>
+            If <code>/etc/pacman.conf</code> already has an <code>[opentubex]</code>
+            section, remove it first, or pacman keeps installing the stable package.
+          </p>
+        </div>
+        <div class="card">
+          <pre><code class="language-shell">sudo pacman-conf --repo-list | grep -qxF 'opentubex-nightly' ||
   printf '%s\n' '' '[opentubex-nightly]' 'SigLevel = Required DatabaseRequired' \
     'Server = https://arch.opentubex.org/$repo/$arch' |
-  sudo tee -a /etc/pacman.conf &gt;/dev/null</code></pre>
-    </div>
-    <div class="card">
-      <pre><code class="language-shell">sudo pacman -Syu opentubex</code></pre>
-    </div>
-    <h2 id="aur">AUR</h2>
-    <p>
-      OpenTubeX is also available in the AUR as
-      <a href="https://aur.archlinux.org/packages/opentubex"><code>opentubex</code></a>,
-      <a href="https://aur.archlinux.org/packages/opentubex-bin"><code>opentubex-bin</code></a>,
-      <a href="https://aur.archlinux.org/packages/opentubex-nightly-bin"><code>opentubex-nightly-bin</code></a>,
-      and <a href="https://aur.archlinux.org/packages/opentubex-git"><code>opentubex-git</code></a>.
-      Installing <code>opentubex</code> from this repository replaces any of
-      them.
-    </p>
+  sudo tee -a /etc/pacman.conf &gt;/dev/null
+sudo pacman -Syu opentubex</code></pre>
+        </div>
+      </section>
 
-    <h2 id="manual-downloads">Manual downloads</h2>
-    <p>
-      You can also download the <code>x86_64</code> <code>.pacman</code> file
-      directly from
-      <a href="https://github.com/OpenTubeX/OpenTubeX/releases">GitHub Releases</a>
-      and install it with <code>sudo pacman -U</code>. Manual installs are not
-      tied to this repository, so they do not receive automatic updates through
-      pacman.
-    </p>
+      <section aria-labelledby="aur">
+        <h2 id="aur">AUR</h2>
+        <p>
+          OpenTubeX is also available in the AUR as
+          <a href="https://aur.archlinux.org/packages/opentubex"><code>opentubex</code></a>,
+          <a href="https://aur.archlinux.org/packages/opentubex-bin"><code>opentubex-bin</code></a>,
+          <a href="https://aur.archlinux.org/packages/opentubex-nightly-bin"><code>opentubex-nightly-bin</code></a>,
+          and <a href="https://aur.archlinux.org/packages/opentubex-git"><code>opentubex-git</code></a>.
+          Installing <code>opentubex</code> from this repository replaces any of
+          them.
+        </p>
+      </section>
 
-    <p>
-      <a href="https://github.com/OpenTubeX/arch">Repository source and maintainer documentation</a>
-    </p>
-  </main>
+      <section aria-labelledby="manual-downloads">
+        <h2 id="manual-downloads">Manual downloads</h2>
+        <p>
+          You can also download the <code>x86_64</code> <code>.pacman</code> file
+          directly from
+          <a href="https://github.com/OpenTubeX/OpenTubeX/releases">GitHub Releases</a>
+          and install it with <code>sudo pacman -U</code>. Manual installs are not
+          tied to this repository, so they do not receive automatic updates through
+          pacman.
+        </p>
+      </section>
+    </main>
+
+    <aside class="sidebar">
+      <nav aria-labelledby="toc-heading">
+        <h2 id="toc-heading">On this page</h2>
+        <ul>
+            <li><a href="#install">Install</a></li>
+            <li><a href="#nightly-builds">Nightly builds</a></li>
+            <li><a href="#aur">AUR</a></li>
+            <li><a href="#manual-downloads">Manual downloads</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="more-heading">
+        <h2 id="more-heading">More</h2>
+        <ul>
+          <li><a href="https://opentubex.org/downloads/"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10l5 5l5-5"/></g></svg>Other downloads</a></li>
+          <li><a href="https://opentubex.org/docs/installing/#linux"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v16m8.001-2A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2a5 5 0 0 1 4-2z"/></svg>Installation guide</a></li>
+          <li><a href="https://github.com/OpenTubeX/arch"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Repository source</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__about">
+        <a class="site-footer__brand" href="https://opentubex.org/">
+          <img src="/mark.svg" alt="" width="28" height="28">
+          OpenTubeX
+        </a>
+        <p>Privacy-first YouTube client</p>
+      </div>
+      <div class="site-footer__links">
+        <nav aria-labelledby="footer-repository">
+          <h2 id="footer-repository">This repository</h2>
+          <ul>
+            <li><a href="https://github.com/OpenTubeX/arch">Source and maintainer documentation</a></li>
+            <li><a href="https://github.com/OpenTubeX/OpenTubeX/releases">GitHub Releases</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-opentubex">
+          <h2 id="footer-opentubex">OpenTubeX</h2>
+          <ul>
+            <li><a href="https://opentubex.org/">Website</a></li>
+            <li><a href="https://opentubex.org/docs/installing/#linux">Installation guide</a></li>
+            <li><a href="https://opentubex.org/donate/">Donate</a></li>
+            <li><a href="https://opentubex.org/privacy/">Privacy policy</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
